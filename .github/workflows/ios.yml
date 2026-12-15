@@ -18,12 +18,12 @@
 },
 {
 "name": "Распаковать архив проекта (если загружен одним файлом)",
-"run": "if [ -f provodki-ios.zip ]; then\nunzip -o -q provodki-ios.zip -x '.github/*'\nfi"
+"run": "if [ -f provodki-ios.zip ]; then\nls -l provodki-ios.zip\nif ! unzip -tq provodki-ios.zip > /dev/null; then\necho '::error::Архив provodki-ios.zip повреждён или загрузился не полностью. Удалите его в репозитории и загрузите заново.'\nexit 1\nfi\nunzip -o -q provodki-ios.zip -x '.github/*'\nelse\necho '::error::В репозитории нет файла provodki-ios.zip (проверьте точное имя)'\nexit 1\nfi"
 },
 {
 "uses": "actions/setup-node@v4",
 "with": {
-"node-version": 20
+"node-version": 22
 }
 },
 {
@@ -49,12 +49,12 @@
 },
 {
 "name": "Распаковать архив проекта (если загружен одним файлом)",
-"run": "if [ -f provodki-ios.zip ]; then\nunzip -o -q provodki-ios.zip -x '.github/*'\nfi"
+"run": "if [ -f provodki-ios.zip ]; then\nls -l provodki-ios.zip\nif ! unzip -tq provodki-ios.zip > /dev/null; then\necho '::error::Архив provodki-ios.zip повреждён или загрузился не полностью. Удалите его в репозитории и загрузите заново.'\nexit 1\nfi\nunzip -o -q provodki-ios.zip -x '.github/*'\nelse\necho '::error::В репозитории нет файла provodki-ios.zip (проверьте точное имя)'\nexit 1\nfi"
 },
 {
 "uses": "actions/setup-node@v4",
 "with": {
-"node-version": 20
+"node-version": 22
 }
 },
 {
@@ -114,12 +114,12 @@
 },
 {
 "name": "Распаковать архив проекта (если загружен одним файлом)",
-"run": "if [ -f provodki-ios.zip ]; then\nunzip -o -q provodki-ios.zip -x '.github/*'\nfi"
+"run": "if [ -f provodki-ios.zip ]; then\nls -l provodki-ios.zip\nif ! unzip -tq provodki-ios.zip > /dev/null; then\necho '::error::Архив provodki-ios.zip повреждён или загрузился не полностью. Удалите его в репозитории и загрузите заново.'\nexit 1\nfi\nunzip -o -q provodki-ios.zip -x '.github/*'\nelse\necho '::error::В репозитории нет файла provodki-ios.zip (проверьте точное имя)'\nexit 1\nfi"
 },
 {
 "uses": "actions/setup-node@v4",
 "with": {
-"node-version": 20
+"node-version": 22
 }
 },
 {
